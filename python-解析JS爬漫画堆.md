@@ -1,4 +1,3 @@
-# python 解析JS爬漫画堆
 ## 一、爬虫解析部分
  
 源码从知乎文章那直接拿来的，原文链接在此：
@@ -9,9 +8,9 @@
 ### 1.上哪找帖子中所说的js文件：
 按F12审查元素，按如下两个图来操作，就能看到对应文件名后有路径，再根据路径就能找到文件，右键保存就行了
 
-![第一步](https://img-blog.csdnimg.cn/20200328110426129.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0FueGlldGllcg==,size_16,color_FFFFFF,t_70#pic_center)
+![第一步](https://github.com/ANXIETIER/MarkdownImages/raw/master/images/001.jpg)
         	
-![第二步](https://img-blog.csdnimg.cn/20200328110440975.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0FueGlldGllcg==,size_16,color_FFFFFF,t_70#pic_center)
+![第二步](https://github.com/ANXIETIER/MarkdownImages/raw/master/images/002.jpg)
 		
 #### 2.关于decrypt20180904.js的修改：
 decrypt20180904函数的修改就直接复制原贴中所提供的源码。
@@ -41,7 +40,7 @@ function h(){
 	return 'ooo'
 }())
 ```
-![两个函数执行结果](https://img-blog.csdnimg.cn/20200328111428441.jpg#pic_center)
+![两个函数执行结果](https://github.com/ANXIETIER/MarkdownImages/raw/master/images/003.jpg)
 
 那么处理方法就很明了了，把匿名函数改成具名函数 Crypto_JS()，大致看了crypto-js.js文件中的代码，实际上 function (root, factory){} 部分不需要，只需要14行以下的部分，翻到最下面可以看到return CryptoJS语句，当时就在这里找到的解决前文所述报错的线索
 		
